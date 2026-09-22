@@ -1,0 +1,94 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "zil"
+version = "0.1.0"
+description = "ZIL: zero-shot, non-synchronized image-to-LiDAR registration"
+readme = "README.md"
+requires-python = ">=3.10,<3.13"
+authors = [
+    {name = "Zijun Li"},
+    {name = "Xiaotian Sun"},
+    {name = "Xuelun Shen"},
+    {name = "Yao Dai"},
+    {name = "Sheng Ao"},
+    {name = "Yangyang Shi"},
+    {name = "Jakob Engel"},
+    {name = "Zhipeng Cai"},
+    {name = "Cheng Wang"},
+]
+keywords = ["computer vision", "lidar", "registration", "camera pose"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Science/Research",
+    "Programming Language :: Python :: 3",
+]
+dependencies = [
+    "addict>=2.4,<3",
+    "einops>=0.8,<1",
+    "flash-attn==2.8.3",
+    "huggingface-hub>=0.28",
+    "numpy>=1.26",
+    "opencv-python>=4.10",
+    "packaging>=24",
+    "Pillow>=10",
+    "PyYAML>=6",
+    "safetensors>=0.4",
+    "scipy>=1.13",
+    "spconv-cu124==2.3.8",
+    "timm>=1.0",
+    "torch==2.6.0",
+    "torchvision==0.21.0",
+]
+
+[project.optional-dependencies]
+demo = [
+    "gradio>=6,<7",
+    "plotly>=5.24,<7",
+]
+dev = [
+    "build>=1.2",
+    "pytest>=8",
+]
+
+[project.scripts]
+zil-register = "zil.cli:main"
+
+[project.urls]
+Homepage = "https://zijunli7.github.io/ZIL/"
+Repository = "https://github.com/ZijunLi7/ZIL"
+"Model weights" = "https://huggingface.co/ZijunLi/ZIL"
+"Online demo" = "https://huggingface.co/spaces/ZijunLi/ZIL"
+Paper = "https://arxiv.org/pdf/2609.22716"
+Video = "https://youtu.be/3ckQcWOTLK0"
+
+[tool.setuptools.packages.find]
+include = ["zil*"]
+exclude = [
+    "zil.training*",
+    "zil.data.training*",
+    "assets*",
+    "checkpoints*",
+    "configs*",
+    "data*",
+    "data_preprocess*",
+    "docs*",
+    "license*",
+    "results*",
+]
+
+[tool.setuptools]
+include-package-data = false
+license-files = [
+    "license/LICENSE",
+    "license/NOTICE",
+    "license/THIRD_PARTY_NOTICES.md",
+]
+
+[tool.setuptools.package-data]
+"zil.data" = ["*.yaml"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

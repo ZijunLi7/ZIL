@@ -1,0 +1,62 @@
+# Local runtime paths
+/checkpoints
+/data
+/results
+/outputs
+
+# Checkpoints and tensor artifacts
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.npz
+
+# Python and compiled artifacts
+__pycache__/
+*.py[codz]
+*.so
+build/
+dist/
+/out/
+*.egg-info/
+
+# Test and tool caches
+/tests/
+.pytest_cache/
+.hypothesis/
+.tox/
+.nox/
+.coverage
+.coverage.*
+coverage.xml
+junit*.xml
+htmlcov/
+.ruff_cache/
+.mypy_cache/
+.cache/
+.ipynb_checkpoints/
+
+# Local environments and editors
+.env
+.env.*
+!.env.example
+.venv/
+.idea/
+.vscode/
+.DS_Store
+*.swp
+*.swo
+*~
+
+# Logs and experiment outputs
+*.log
+wandb/
+runs/
+lightning_logs/
+multirun/
+.hydra/
+*.prof
+*.nsys-rep
+
+/data_preprocess/*/raw

@@ -1,0 +1,57 @@
+name: Package checks
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: python -m pip install --upgrade pip
+      - run: python -m pip install --no-deps -e .
+      - run: python -m pip install numpy Pillow huggingface-hub safetensors build 'setuptools>=69' wheel
+      - run: python -m build --no-isolation
+      - name: Verify inference-only distributions
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import tarfile
+          import zipfile
+
+          forbidden = ("zil/training/", "zil/data/training/")
+          artifacts = sorted(Path("dist").glob("zil-*"))
+          assert artifacts, "No distribution artifacts were built"
+          for artifact in artifacts:
+              if artifact.suffix == ".whl":
+                  with zipfile.ZipFile(artifact) as archive:
+                      names = archive.namelist()
+                      metadata = [
+                          name for name in names
+                          if name.endswith(".dist-info/entry_points.txt")
+                      ]
+                      assert len(metadata) == 1
+                      entry_points = archive.read(metadata[0]).decode().strip()
+                      assert entry_points == (
+                          "[console_scripts]\n"
+                          "zil-register = zil.cli:main"
+                      )
+                      assert "zil/_inference.py" in names
+                      assert "zil/infer.py" not in names
+              elif artifact.name.endswith(".tar.gz"):
+                  with tarfile.open(artifact, "r:gz") as archive:
+                      names = [
+                          name.split("/", 1)[-1]
+                          for name in archive.getnames()
+                          if "/" in name
+                      ]
+              else:
+                  continue
+              leaked = [name for name in names if name.startswith(forbidden)]
+              assert not leaked, f"Training files leaked into {artifact}: {leaked[:5]}"
+          PY

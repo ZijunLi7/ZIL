@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 220" role="img" aria-labelledby="title description">
+  <title id="title">ZIL logo</title>
+  <desc id="description">A camera image plane and LiDAR scan aligned around a common center, followed by a geometric ZIL wordmark.</desc>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Image branch: an orange camera frustum and image plane. -->
+    <path d="M32 110 L95 49 M32 110 L95 171 M95 49 L95 171" stroke="#ff8000" stroke-width="7"/>
+    <path d="M95 49 L125 64 L125 156 L95 171" stroke="#ff8000" stroke-width="7" opacity="0.72"/>
+
+    <!-- LiDAR branch: cyan scan returns converging on the same registration center. -->
+    <path d="M120 46 C176 54 202 75 208 110 C202 145 176 166 120 174" stroke="#149dcc" stroke-width="8" stroke-dasharray="2 18"/>
+    <path d="M132 69 C168 74 183 88 187 110 C183 132 168 146 132 151" stroke="#149dcc" stroke-width="7" stroke-dasharray="2 15" opacity="0.76"/>
+
+    <!-- Shared alignment target. -->
+    <path d="M110 82 V138 M82 110 H138" stroke="#0b1f4d" stroke-width="7"/>
+    <circle cx="110" cy="110" r="13" fill="#ffffff" stroke="#0b1f4d" stroke-width="6"/>
+    <circle cx="110" cy="110" r="6" fill="#04742b" stroke="none"/>
+
+    <!-- Font-independent geometric wordmark. -->
+    <path d="M254 44 H390 L254 176 H390" stroke="#0b1f4d" stroke-width="25" stroke-linecap="square"/>
+    <path d="M449 44 H527 M488 44 V176 M449 176 H527" stroke="#0b1f4d" stroke-width="25" stroke-linecap="square"/>
+    <path d="M588 44 V176 H722" stroke="#0b1f4d" stroke-width="25" stroke-linecap="square"/>
+  </g>
+</svg>

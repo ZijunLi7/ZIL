@@ -1,0 +1,15 @@
+ZIL — Zero-shot Image-to-LiDAR Registration Model
+
+ZIL incorporates code from VGGT, Pi3, Naver/CroCo, Utonia and their identified
+upstream components. Copyright remains with the respective authors. The
+Apache-2.0 LICENSE in this directory applies to ZIL-original code and separately
+identified Apache-2.0 portions.
+
+The ZIL rightsholder provides ZIL-authored contributions to the separately
+distributed inference checkpoint under CC BY-NC 4.0
+(https://creativecommons.org/licenses/by-nc/4.0/). The checkpoint retains
+weights from facebook/VGGT-1B and Pointcept/Utonia, whose model cards identify
+CC BY-NC 4.0. Use, sharing, and adaptation must remain non-commercial and meet
+the applicable attribution and modification-notice conditions. VGGT source in
+the ZIL runtime remains subject to the separate VGGT License v1 and Acceptable
+Use Policy. See THIRD_PARTY_NOTICES.md for the detailed notices and terms.

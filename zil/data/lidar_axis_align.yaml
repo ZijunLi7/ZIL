@@ -1,0 +1,7 @@
+# R_flu_from_native; p_flu = R @ p_native. Values preserved from the source.
+KITTI: [[1,0,0],[0,1,0],[0,0,1]]
+KITTI360: [[1,0,0],[0,1,0],[0,0,1]]
+Lyft: [[-1,0,0],[0,-1,0],[0,0,1]]
+# The prepared PandaSet adapter already exports FLU and sets axis_aligned=True.
+PandaSet: [[0,-1,0],[1,0,0],[0,0,1]]
+Nuscenes: [[0,1,0],[-1,0,0],[0,0,1]]

@@ -1,0 +1,23 @@
+
+--extra-index-url https://download.pytorch.org/whl/cu124
+--find-links https://data.pyg.org/whl/torch-2.6.0+cu124.html
+
+torch==2.6.0+cu124
+torchvision==0.21.0+cu124
+numpy==2.4.2
+scipy==1.17.0
+opencv-python==4.11.0.86
+Pillow==12.1.0
+PyYAML==6.0.3
+safetensors==0.6.2
+spconv-cu124==2.3.8
+flash-attn==2.8.3
+timm==1.0.24
+addict==2.4.0
+einops==0.8.2
+packaging==26.0
+ninja==1.13.0
+wheel==0.45.1
+setuptools==69.5.1
+huggingface-hub==1.4.1
+typing-extensions==4.15.0

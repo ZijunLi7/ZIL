@@ -1,0 +1,13 @@
+{
+  "zil": {
+    "frame_mode": "cross",
+    "grid_size": 0.01,
+    "point_scale": 75.0,
+    "axis_align": true,
+    "pc_truncate_radius_m": 75.0,
+    "translation_scale": 10.0,
+    "utonia_input_scale": 5.0,
+    "post_encoder_z_shift": true,
+    "max_pc_tokens": 2048
+  }
+}
