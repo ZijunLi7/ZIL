@@ -193,6 +193,11 @@ If you find ZIL useful, please cite our [paper](https://arxiv.org/pdf/2609.22716
 }
 ```
 
+## 📬 Contact
+
+If you find ZIL useful or have suggestions for improving it, please contact
+[Zijun Li](mailto:lizijun@stu.xmu.edu.cn).
+
 ## 🙏 Acknowledgements
 
 ZIL contains or adapts components from VGGT, Pi3, Naver/CroCo, and Utonia. Their
