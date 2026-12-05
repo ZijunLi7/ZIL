@@ -22,6 +22,7 @@ Zhipeng Cai<sup>2,†</sup> · Cheng Wang<sup>1,†</sup>
 
 <a href="https://zijunli7.github.io/ZIL/"><img src="https://img.shields.io/badge/Project_Page-3A464E?logo=gumtree" alt="Project Page"></a>
 <a href="https://arxiv.org/pdf/2609.22716"><img src="https://img.shields.io/badge/arXiv-2609.22716-b31b1b?logo=arxiv" alt="arXiv:2609.22716"></a>
+<img src="https://img.shields.io/badge/AAAI-accepted-12386b" alt="AAAI accepted">
 <a href="https://huggingface.co/ZijunLi/ZIL"><img src="https://img.shields.io/badge/%F0%9F%A4%97_Hugging_Face-Model-F0CD4B?labelColor=666EEE" alt="Hugging Face Model"></a>
 <a href="https://huggingface.co/spaces/ZijunLi/ZIL"><img src="https://img.shields.io/badge/%F0%9F%A4%97_Hugging_Face-Demo-F0CD4B?labelColor=666EEE" alt="Hugging Face Demo"></a>
 <a href="https://github.com/ZijunLi7/ZIL/stargazers"><img src="https://img.shields.io/github/stars/ZijunLi7/ZIL?style=social" alt="GitHub Repo stars"></a>
@@ -37,6 +38,7 @@ ZIL is a unified model for non-synchronized image-to-LiDAR registration, designe
 
 ## 📰 News
 
+- **2026-12:** ZIL was accepted to the AAAI Conference on Artificial Intelligence.
 - **2026-09:** Inference and data-processing code, the public package API,
   Hugging Face model weights, and the demo Space are available. Training code
   will be released once it is ready.
